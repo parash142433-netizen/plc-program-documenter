@@ -1,0 +1,12 @@
+{
+  "name": "plc-program-documenter-tools",
+  "private": true,
+  "description": "Pinned dependencies for render-figs.js, build-docx.js and pdf_check.mjs. Install in a short work folder, not in the skill folder.",
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.80",
+    "@resvg/resvg-js": "2.6.2",
+    "docx": "9.5.1",
+    "node-html-parser": "7.0.1",
+    "pdfjs-dist": "5.4.149"
+  }
+}

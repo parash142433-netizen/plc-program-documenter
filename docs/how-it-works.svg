@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="How the skill works: your .awl and .mwp files go to scripts that take the inventory, Claude reads the logic, and an FDS following GAMP 5 is written and exported to Word and PDF">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6b7a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="330" rx="16" fill="#f6f8fa" stroke="#d0d7de"/>
+
+  <!-- step numbers and titles -->
+  <g font-size="13" font-weight="600" fill="#57606a" letter-spacing="1.5">
+    <text x="30" y="44">1 · YOUR FILES</text>
+    <text x="275" y="44">2 · SCRIPTS</text>
+    <text x="520" y="44">3 · CLAUDE</text>
+    <text x="765" y="44">4 · DOCUMENTS</text>
+  </g>
+
+  <!-- 1. files -->
+  <rect x="30" y="60" width="205" height="240" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <g>
+    <path d="M55 86 h58 l16 16 v74 h-74 z" fill="#ddf4ff" stroke="#54aeff"/>
+    <path d="M113 86 v16 h16" fill="none" stroke="#54aeff"/>
+    <text x="92" y="146" font-size="15" font-weight="700" fill="#0969da" text-anchor="middle">.awl</text>
+    <path d="M140 86 h58 l16 16 v74 h-74 z" fill="#fbefff" stroke="#c297ff"/>
+    <path d="M198 86 v16 h16" fill="none" stroke="#c297ff"/>
+    <text x="177" y="146" font-size="15" font-weight="700" fill="#8250df" text-anchor="middle">.mwp</text>
+  </g>
+  <text x="132" y="212" font-size="15" font-weight="600" fill="#1f2328" text-anchor="middle">Program and project file</text>
+  <text x="132" y="236" font-size="13" fill="#57606a" text-anchor="middle">exported from</text>
+  <text x="132" y="256" font-size="13" fill="#57606a" text-anchor="middle">STEP 7-Micro/WIN</text>
+
+  <line x1="237" y1="180" x2="271" y2="180" stroke="#5b6b7a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 2. scripts -->
+  <rect x="275" y="60" width="205" height="240" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="295" y="94" font-size="15" font-weight="600" fill="#1f2328">Take the inventory</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="295" y="126">• Blocks and call graph</text>
+    <text x="295" y="150">• I/O and timers</text>
+    <text x="295" y="174">• Stored setpoints, ranges</text>
+    <text x="306" y="194" fill="#1f2328">and PID settings</text>
+    <text x="295" y="218">• Code that needs a</text>
+    <text x="306" y="238">second look</text>
+  </g>
+  <text x="295" y="282" font-size="12" fill="#57606a" font-family="Consolas, Menlo, monospace">awl_xref · mwp_decode</text>
+
+  <line x1="482" y1="180" x2="516" y2="180" stroke="#5b6b7a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 3. Claude -->
+  <rect x="520" y="60" width="205" height="240" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="540" y="94" font-size="15" font-weight="600" fill="#1f2328">Read the logic</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="540" y="126">• Operating modes</text>
+    <text x="540" y="150">• Start-up sequences</text>
+    <text x="540" y="174">• Alarms and interlocks</text>
+    <text x="540" y="198">• Findings, with location</text>
+  </g>
+  <g font-size="12" font-weight="600">
+    <rect x="540" y="230" width="52" height="24" rx="12" fill="#dafbe1" stroke="#4ac26b"/>
+    <text x="566" y="246" text-anchor="middle" fill="#1a7f37">fact</text>
+    <rect x="598" y="230" width="68" height="24" rx="12" fill="#fff8c5" stroke="#d4a72c"/>
+    <text x="632" y="246" text-anchor="middle" fill="#9a6700">assumed</text>
+    <rect x="672" y="230" width="40" height="24" rx="12" fill="#ffebe9" stroke="#ff8182"/>
+    <text x="692" y="246" text-anchor="middle" fill="#cf222e">TBC</text>
+  </g>
+  <text x="540" y="282" font-size="12" fill="#57606a">every claim marked by its source</text>
+
+  <line x1="727" y1="180" x2="761" y2="180" stroke="#5b6b7a" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 4. documents -->
+  <rect x="765" y="60" width="205" height="240" rx="12" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5"/>
+  <text x="785" y="94" font-size="15" font-weight="600" fill="#1f2328">FDS following GAMP 5</text>
+  <g font-size="13" fill="#1f2328">
+    <text x="785" y="126">• Requirement IDs</text>
+    <text x="785" y="150">• Traceability to OQ tests</text>
+    <text x="785" y="174">• 21 CFR Part 11, clause</text>
+    <text x="796" y="194">by clause</text>
+    <text x="785" y="218">• Assumptions and</text>
+    <text x="796" y="238">open items</text>
+  </g>
+  <g font-size="12" font-weight="700">
+    <rect x="785" y="262" width="60" height="24" rx="5" fill="#ddf4ff" stroke="#54aeff"/>
+    <text x="815" y="278" text-anchor="middle" fill="#0969da">Word</text>
+    <rect x="853" y="262" width="52" height="24" rx="5" fill="#ffebe9" stroke="#ff8182"/>
+    <text x="879" y="278" text-anchor="middle" fill="#cf222e">PDF</text>
+  </g>
+</svg>

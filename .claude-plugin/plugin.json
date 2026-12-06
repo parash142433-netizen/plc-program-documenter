@@ -1,0 +1,7 @@
+{
+  "name": "plc-program-documenter",
+  "version": "0.1.0",
+  "description": "Document the PLC program on a legacy machine and write a Functional Design Specification following GAMP 5, with a 21 CFR Part 11 assessment, exported to Word and PDF. Built for Siemens S7-200 (.awl and .mwp).",
+  "license": "MIT",
+  "keywords": ["plc", "s7-200", "step7-microwin", "fds", "functional-design-specification", "gamp5", "21-cfr-part-11", "gxp", "validation", "legacy"]
+}

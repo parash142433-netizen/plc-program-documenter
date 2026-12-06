@@ -1,0 +1,23 @@
+# Your PLC programs and projects stay out of the repository
+*.awl
+*.mwp
+*.mwp.bak
+
+# Generated documents and working folders
+*.docx
+*.pdf
+figs/
+check/
+work/
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
